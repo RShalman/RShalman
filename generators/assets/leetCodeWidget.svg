@@ -137,7 +137,7 @@
                             }
                             
                             .circle:after {
-                                background: radial-gradient(farthest-side, rgb(255,166,22) 98%, #0000) top/5px 5px no-repeat, conic-gradient(rgb(255,166,22) calc(1.11164813919768 * 1%), #0000 0);
+                                background: radial-gradient(farthest-side, rgb(255,166,22) 98%, #0000) top/5px 5px no-repeat, conic-gradient(rgb(255,166,22) calc(1.1105746016417188 * 1%), #0000 0);
                             }
                     </style>
                         
@@ -165,31 +165,31 @@
                                     <div class="detail">
                                         <div class="detailInfo">
                                             <p>Easy</p>
-                                            <p>34 / 979</p>
+                                            <p>34 / 980</p>
                                             <p>Beats 66.3%</p>
                                         </div>
                                         <div style="background-color: rgba(44,187,93,.25);" class="detailBar">
-                                            <span style="background-color: rgb(0,184,163); width: 3.4729315628192037%;" class="progress" />
+                                            <span style="background-color: rgb(0,184,163); width: 3.4693877551020407%;" class="progress" />
                                         </div>
                                     </div>
 <div class="detail">
                                         <div class="detailInfo">
                                             <p>Medium</p>
-                                            <p>11 / 2160</p>
+                                            <p>11 / 2162</p>
                                             <p>Beats 41%</p>
                                         </div>
                                         <div style="background-color: rgba(255,192,30,.25);" class="detailBar">
-                                            <span style="background-color: rgb(255, 192, 30); width: 0.5092592592592592%;" class="progress" />
+                                            <span style="background-color: rgb(255, 192, 30); width: 0.5087881591119334%;" class="progress" />
                                         </div>
                                     </div>
 <div class="detail">
                                         <div class="detailInfo">
                                             <p>Hard</p>
-                                            <p>1 / 999</p>
+                                            <p>1 / 1000</p>
                                             <p>Not enough data</p>
                                         </div>
                                         <div style="background-color: rgba(239,71,67,.25);" class="detailBar">
-                                            <span style="background-color: rgb(239, 71, 67); width: 0.10010010010010009%;" class="progress" />
+                                            <span style="background-color: rgb(239, 71, 67); width: 0.1%;" class="progress" />
                                         </div>
                                     </div> 
                                     
